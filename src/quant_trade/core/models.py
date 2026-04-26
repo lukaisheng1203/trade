@@ -25,11 +25,7 @@ class Bar(BaseModel):
         trade_date_str = str(row["trade_date"])
         return cls(
             ts_code=str(row["ts_code"]),
-            trade_date=date(
-                int(trade_date_str[:4]),
-                int(trade_date_str[4:6]),
-                int(trade_date_str[6:8]),
-            ),
+            trade_date=date(int(trade_date_str[:4]), int(trade_date_str[4:6]), int(trade_date_str[6:8])),
             open=float(row["open"]),
             high=float(row["high"]),
             low=float(row["low"]),

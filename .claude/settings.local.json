@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c \"import quant_trade; print\\('OK'\\)\")",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git config *)",
+      "Bash(pip show *)",
+      "Bash(python -m pytest tests/core/test_models.py -v)",
+      "Bash(git commit *)",
+      "Bash(python -m pytest tests/data/test_csv_bundle.py -v)",
+      "Bash(python -m pytest tests/data/test_store.py -v)",
+      "Bash(python -m pytest tests/data/test_symbols.py tests/data/test_filters.py -v)",
+      "Bash(python -m pytest tests/data/ -v)",
+      "Bash(python -m pytest tests/backtest/ -v)",
+      "Bash(python -m pytest --tb=short -v)"
+    ]
+  }
+}
